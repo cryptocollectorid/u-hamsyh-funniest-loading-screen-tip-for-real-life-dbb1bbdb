@@ -1,0 +1,1 @@
+{"description":"One loading screen tip for real life, written to /output/entry.txt.","license":"MIT","name":"u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
